@@ -47,6 +47,7 @@ The data ends in June 2022. Comparing 2022 with all of 2021 would show a 1.5% de
 ## Limitations
 
 - The company and its data are fictional.
+- In the Monthly Returns card, a positive percentage means fewer returns than the prior month (an improvement).
 - The gauges in Product Detail use the last calendar month, not the last month with sales.
 - "Most Returned Product Type" does not require a minimum sales volume.
 
